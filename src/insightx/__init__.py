@@ -1,0 +1,2 @@
+"""InsightX package."""
+
